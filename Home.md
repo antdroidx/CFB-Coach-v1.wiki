@@ -16,31 +16,31 @@ _October 1, 2017_
 Stable Version: 2017-10-01C
 
 Updates/Features:
-UI updates
-Ability to edit team names
-Expanded universe (i.e. 100 teams and new conferences)
-Expanded to 12 Bowl Games
-Expanded the names database by over a thousand names based on real NCAA rosters this season + NCAA Football game names database
-CPU Strategies based on roster strengths (starts Year 2 for now, can't get it to work right off the bat)
-Updates with internal game algorithms
-Improved scheduling logic (Out of Conf schedule changes each season)
-Improved poll logic for weeding out smaller conference/weaker schedules
-Improved prestige growth/decline logic
-Updated logo
-Other things under the hood
+* UI updates
+* Ability to edit team names
+* Expanded universe (i.e. 100 teams and new conferences)
+* Expanded to 12 Bowl Games
+* Expanded the names database by over a thousand names based on real NCAA rosters this season + NCAA Football game names database
+* CPU Strategies based on roster strengths (starts Year 2 for now, can't get it to work right off the bat)
+* Updates with internal game algorithms
+* Improved scheduling logic (Out of Conf schedule changes each season)
+* Improved poll logic for weeding out smaller conference/weaker schedules
+* Improved prestige growth/decline logic
+* Updated logo
+* Other things under the hood
 
 
 
 
 
-Future Features?
-expand recruiting features
-conference prestige
-edit conference names
-add other positions (P, TE, DL, LB)
-expand playbook options
-create 12 team conferences
-updates to off-season news/infractions
-Github source code & apk download: https://github.com/minotauri/CFB-Coach
+**Future Features?**
+* expand recruiting features
+* conference prestige
+* edit conference names
+* add other positions (P, TE, DL, LB)
+* expand playbook options
+* create 12 team conferences
+* updates to off-season news/infractions
+* Github source code & apk download: https://github.com/minotauri/CFB-Coach
 
 
