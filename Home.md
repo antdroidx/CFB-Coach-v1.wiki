@@ -1,0 +1,43 @@
+Welcome to the CFB-Coach wiki!
+After getting permission from /u/jonesguy14 to post this, I am now releasing my expansion of College Football Coach for android. It's still in development, but should be fully functional now.
+Please share comments, suggestions, bugs, etc.
+
+Installation
+Go to github, and download the "apk" file to your phone or to your PC (and then transfer to your phone). Once on your phone, use a file manager to install the APK. There are two versions available, "release" and "debug" -- the debug versions seems to work on older Android OS's.
+
+Screenshots: https://imgur.com/a/d0j4i
+My website: http://www.Antdroid.net
+
+Changelog:
+October 1, 2017
+Stable Version: 2017-10-01C
+
+Updates/Features:
+UI updates
+Ability to edit team names
+Expanded universe (i.e. 100 teams and new conferences)
+Expanded to 12 Bowl Games
+Expanded the names database by over a thousand names based on real NCAA rosters this season + NCAA Football game names database
+CPU Strategies based on roster strengths (starts Year 2 for now, can't get it to work right off the bat)
+Updates with internal game algorithms
+Improved scheduling logic (Out of Conf schedule changes each season)
+Improved poll logic for weeding out smaller conference/weaker schedules
+Improved prestige growth/decline logic
+Updated logo
+Other things under the hood
+
+
+
+
+
+Future Features?
+expand recruiting features
+conference prestige
+edit conference names
+add other positions (P, TE, DL, LB)
+expand playbook options
+create 12 team conferences
+updates to off-season news/infractions
+Github source code & apk download: https://github.com/minotauri/CFB-Coach
+
+
