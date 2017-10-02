@@ -13,7 +13,7 @@ Go to github, and download the "apk" file to your phone or to your PC (and then 
 **Changelog:**
 
 October 2, 2017
-
+Test: 2017-10-02
 Signifcant updates to Coaching & Infraction system. Hire new coachs for medicore teams and (random based) infraction system for good teams to balance game play. Also added Rivalry marker in schedule on request, and improved Prestige and Poll Logic
 
 _October 1, 2017_
