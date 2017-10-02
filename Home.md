@@ -11,6 +11,7 @@ Go to github, and download the "apk" file to your phone or to your PC (and then 
 **My website:** http://www.Antdroid.net
 
 **Changelog:**
+
 _October 1, 2017_
 Stable Version: 2017-10-01C
 
