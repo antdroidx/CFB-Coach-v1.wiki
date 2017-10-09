@@ -11,6 +11,11 @@ Go to github, and download the "apk" file to your phone or to your PC (and then 
 **My website:** http://www.Antdroid.net
 
 **Changelog:**
+October 8, 2017
+I havent updated the log in a while but several things have changed in the past week's worth of builds:
+
+Latest changes: AP Poll History, 12 Team Conferences/120 teams, In-Game Editor, more off-season bonus/infractions, team history log, material design, improve out of conference scheduling rotation, more stats, more tweaks, etc.
+
 
 October 2, 2017
 
