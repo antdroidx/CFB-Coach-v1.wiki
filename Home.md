@@ -12,7 +12,7 @@ Go to github, and download the "apk" file to your phone or to your PC (and then 
 
 **Changelog:**
 
-**October 8, 2017**
+_**October 8, 2017**_
 
 Test: 2017-10-08-B
 
@@ -21,13 +21,13 @@ I havent updated the log in a while but several things have changed in the past 
 Latest changes: AP Poll History, 12 Team Conferences/120 teams, In-Game Editor, more off-season bonus/infractions, team history log, material design, improve out of conference scheduling rotation, more stats, more tweaks, etc.
 
 
-**October 2, 2017**
+_**October 2, 2017**_
 
 Test: 2017-10-02
 
 Signifcant updates to Coaching & Infraction system. Hire new coachs for medicore teams and (random based) infraction system for good teams to balance game play. Also added Rivalry marker in schedule on request, and improved Prestige and Poll Logic
 
-_October 1, 2017_
+_**October 1, 2017**_
 
 Stable Version: 2017-10-01C
 
