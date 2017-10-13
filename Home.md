@@ -12,6 +12,17 @@ Go to github, and download the "apk" file to your phone or to your PC (and then 
 
 **Changelog:**
 
+_**October 12, 2017**_
+
+Over the past couple days, there have been some significant changes:
+
+New Positions: Linebackers, Tight Ends, and Defensive Lineman
+Defensive Stats & Stat Tracking
+Team Strength of Schedule stat tracking
+New gameplay engine & new offensive and defensive game plans
+Bug fixes, etc.
+
+
 _**October 8, 2017**_
 
 Test: 2017-10-08-B
