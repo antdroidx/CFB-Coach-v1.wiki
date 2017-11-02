@@ -1,6 +1,6 @@
-## **Users can now create their own 120 team universes!**
+## **Users can now create their own 120 team universes and bowl game names!**
 
-The format for it is quite simple. First off, you MUST have 10 conferences and 12 teams per conference. Anything else will not work.
+The format for it is quite simple. First off, you MUST have 10 conferences and 12 teams per conference. There must be 18 bowl game names as well. Anything else will not work.
 
 Create a text or csv file and place it on your phone storage or sdcard.
 
@@ -15,3 +15,5 @@ The first series are the 10 conference strings. Please make sure to have the [] 
 The second series of items are the 12 teams per conferences. They follow this notation:
 
 TEAM NAME, Team Abbr (4 letters max), Conf Name (must match!), Team Prestige (25-95), Rival Abb
+
+Finally at the end of the file are the Bowl Name strings. Please make sure you have 18 bowl games listed in order of best to worst and separated by a comma and NO line breaks!
