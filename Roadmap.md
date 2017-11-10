@@ -25,15 +25,15 @@ The new format would be something like:
 * Week 22 - Recruiting Phase II and so on... 
 
 
-##Import Names
+## Import Names
 
 I'd like to add more import features like the ability to import coach names, and player names. This is a relatively simple thing to do, just want to have a roster prepared. I am debating whether or not to import ratings as well. I am thinking no, because I want the universe random a la Front Office Football's X-Factor.
 
-##Dark Theme
+## Dark Theme
 
 I am going to at some point transition to a dark theme instead of white background. 
 
-##Recruiting Expansion
+## Recruiting Expansion
 
 I would like to do more recruitment changes -- things like:
 
