@@ -1,10 +1,9 @@
 ## **Users can now create their own 120 team universes and bowl game names!**
 
-**NEW**
+## **NEW**
 
-`Jabba1984 from Reddit has created an Excel-based Universe editor!`
-`For download and info please check it out on this github - instructions are in the file itself: `
-`https://github.com/minotauri/CFB-Coach/tree/master/Universe`
+Jabba1984 from Reddit has created an Excel-based Universe editor!
+For download and info please check it out on this github - instructions are in the file itself: https://github.com/minotauri/CFB-Coach/tree/master/Universe
 
 
 
