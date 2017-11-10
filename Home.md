@@ -42,15 +42,6 @@ _Implemented Updates/Features:_
 * Upcoming games news feature new
 * Other things under the hood
 
-
-Future Features?!?
-* expand recruiting features
-* themes - changing over to material design slowly.
-* External saves for off-line editing
-* collapsible conference standings
-* import/export rosters
-
-
 Github source code & apk download:
 https://github.com/minotauri/CFB-Coach
 
