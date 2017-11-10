@@ -1,5 +1,13 @@
 ## **Users can now create their own 120 team universes and bowl game names!**
 
+**NEW**
+
+Jabba1984 from Reddit has created an Excel-based Universe editor!
+For download and info please check it out on this github - instructions are in the file itself: 
+https://github.com/minotauri/CFB-Coach/tree/master/Universe
+
+
+
 The format for it is quite simple. First off, you MUST have 10 conferences and 12 teams per conference. There must be 18 bowl game names as well. Anything else will not work.
 
 Create a text or csv file and place it on your phone storage or sdcard.
