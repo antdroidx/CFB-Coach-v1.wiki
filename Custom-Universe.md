@@ -20,6 +20,19 @@ The first series are the 10 conference strings. Please make sure to have the [] 
 
 The second series of items are the 12 teams per conferences. They follow this notation:
 
-TEAM NAME, Team Abbr (4 letters max), Conf Name (must match!), Team Prestige (25-95), Rival Abb
+TEAM NAME, Team Abbr (4 letters max), Conf Name (must match!), Team Prestige (25-95), Rival Abb, Region Location
+
+The regions are as follows:
+
+* 0 - Northwest
+* 1 - West Coast
+* 2 - Southwest
+* 3 - Rockies
+* 4 - Great Plains
+* 5 - Texas
+* 6 - Great Lakes
+* 7 - Atlantic
+* 8 - Florida
+* 9 - South
 
 Finally at the end of the file are the Bowl Name strings. Please make sure you have 18 bowl games listed in order of best to worst and separated by a comma and NO line breaks!
