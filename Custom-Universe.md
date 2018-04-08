@@ -13,7 +13,7 @@ Create a text or csv file and place it on your phone storage or sdcard.
 
 **The following is an example format:**
 
-[https://raw.githubusercontent.com/minotauri/CFB-Coach/master/Universe/customUniverseV2.txt](https://raw.githubusercontent.com/minotauri/CFB-Coach/master/Universe/customUniverseV2.txt)
+[https://github.com/antdroidx/CFB-Coach/blob/master/Universe/customUniverseV2-1.txt](https://github.com/antdroidx/CFB-Coach/blob/master/Universe/customUniverseV2-1.txt)
 
 The first series are the 10 conference strings. Please make sure to have the [] designators between each block of data.
 
