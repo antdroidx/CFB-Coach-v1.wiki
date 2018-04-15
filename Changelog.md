@@ -1,5 +1,10 @@
 04-14-2018: Bug fixes related to activity switching changes. Added clickable links to Standings/Ranking screens
 
+Official Release!
+
+Beta Release: Includes Conf Realignment Invite System
+
+
 04-11-2018: Recruiting display fixes. More play-by-play dialog. Transfer Student tweaks. Android app switching Activity fix. Names db additions.
 
 04-10-2018: Display error fixes in recruiting screen. Added Regional Filters in Recruiting. Updated font sizes in Settings dialog.
