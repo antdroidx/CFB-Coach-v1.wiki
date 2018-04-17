@@ -1,3 +1,19 @@
+v1.0.6:
++ Recruiting crash fix
+
+v1.0.5:
++ New Season Goals & Updated Season Summary screens.
++ UI Improvements
++ Code Optimizations.
+
+v1.0.4:
++ Implemented new college football kick-off rule changes. 
++ Enhanced Pro Mock Draft screen with Round/Selection/Team
++ Balanced recruiting budgets.
++ Fixed Reception Yardage display in Full Play-by-Play logging.
++ Improved Conference Realignment System Logic
++ Minor bug fixes.
+
 04-14-2018: Bug fixes related to activity switching changes. Added clickable links to Standings/Ranking screens
 
 Official Release!
