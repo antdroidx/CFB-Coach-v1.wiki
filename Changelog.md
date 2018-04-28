@@ -1,4 +1,6 @@
-v1.1.5 Major changelog summary:
+v1.1.5 
+
+Major changelog summary:
 I released a big update yesterday after sitting down listening to music and having a free friday evening. I squashed several bugs that people posted such as various text errors, team highlighting and a game sim error (using the wrong playbook!)
 
 Mid-Season Player Progression
