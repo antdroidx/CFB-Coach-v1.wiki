@@ -1,3 +1,6 @@
+**This is not actively updated. For Game Manual and Updates, please refer to http://www.Antdroid.net**
+
+
 After getting permission from /u/jonesguy14 to post this, I am now releasing my expansion of College Football Coach for android. It's still in development, but should be fully functional now.
 Please share comments, suggestions, bugs, etc.
 
