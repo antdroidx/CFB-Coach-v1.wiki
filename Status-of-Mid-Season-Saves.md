@@ -46,28 +46,28 @@ Injuries: 0%
 Suspensions: 0%
 
 
-## Roster Data: 20%
+## Roster Data: 95%
 HC: 95%
 
 QB: 95%
 
-RB: 0%
+RB: 95%
 
-WR: 0%
+WR: 95%
 
-TE: 0%
+TE: 95%
 
-OL: 0%
+OL: 95%
 
-K: 0%
+K: 95%
 
-DL: 0%
+DL: 95%
 
-LB: 0%
+LB: 95%
 
-CB: 0%
+CB: 95%
 
-S: 0%
+S: 95%
 
 
 ## Simulated Game Data: 90%
