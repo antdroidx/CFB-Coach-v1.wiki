@@ -1,6 +1,8 @@
 _Here's the current status of Mid-Season Save implementation as of January 04, 2019 (2:15PM PST)_
 
-Overall Completion: 30%
+# Overall Completion: 30%
+
+
 ## League Data: 20%
 
 League Profile: 90%
